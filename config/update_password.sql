@@ -1,0 +1,1 @@
+UPDATE users SET password_hash='$2y$10$ArjjlPJpQfkqjcVaXioWOusSmdspqSDMnwgFhWics2zl67I9XszzG' WHERE email='mica@maq.com';
